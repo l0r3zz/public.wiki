@@ -283,7 +283,7 @@ Plenty of space on / now and the apt update proceeds without error...
     Get:37 http://us-east-1.ec2.archive.ubuntu.com trusty/universe amd64 Packages [5,859 kB]
     Get:38 http://security.ubuntu.com trusty-security/universe Sources [71.3 kB]   
     Get:39 http://security.ubuntu.com trusty-security/main amd64 Packages [725 kB] 
-   Get:40 http://us-east-1.ec2.archive.ubuntu.com trusty/multiverse amd64 Packages [132 kB]
+    Get:40 http://us-east-1.ec2.archive.ubuntu.com trusty/multiverse amd64 Packages [132 kB]
     Get:41 http://us-east-1.ec2.archive.ubuntu.com trusty/main Translation-en [762 kB]
     Get:42 http://us-east-1.ec2.archive.ubuntu.com trusty/multiverse Translation-en [102 kB]
     Get:43 http://us-east-1.ec2.archive.ubuntu.com trusty/restricted Translation-en [3,457 B]
