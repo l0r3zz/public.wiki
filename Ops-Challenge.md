@@ -119,7 +119,8 @@ Looks like no DNS resolution...
     root@ip-172-31-255-24:[2018-04-07 15:03:39]-#ping www.google.com
     ping: unknown host www.google.com
 
-We can fix that: 
+We can fix that:
+ 
     root@ip-172-31-255-24:[2018-04-07 15:03:59]-#vi /etc/resolv.conf
     # add 8.8.8.8 to the nameserver line in /etc/resolve.conf
     root@ip-172-31-255-24:[2018-04-07 15:04:32]-#ping www.google.com
