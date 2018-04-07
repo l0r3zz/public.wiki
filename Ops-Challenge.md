@@ -1,2 +1,2 @@
-## # This page contains the Documentation for the Slack Ops Challenge
+## This page contains the Documentation for the Slack Ops Challenge
 
