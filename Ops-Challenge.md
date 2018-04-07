@@ -1,7 +1,7 @@
 ### This page contains the Documentation for the Slack Ops Challenge
 
-First I **sshed** in as root and had a look around:
-> 
+First I **sshed** in as root, set my prompt to display a **timestamp** for my commands and had a look around:
+`
 l0r3zz@triambika:[2018-04-07 07:55:36]-$ssh root@52.90.0.128
 The authenticity of host '52.90.0.128 (52.90.0.128)' can't be established.
 ECDSA key fingerprint is SHA256:NEdlqYvzUv4zb2uOLxJQ5yY+dwSd+MxRJm4It3RbY8s.
@@ -70,4 +70,4 @@ root@ip-172-31-255-24:[2018-04-07 14:59:57]-#cat /etc/resolv
 resolvconf/  resolv.conf  
 root@ip-172-31-255-24:[2018-04-07 14:59:57]-#cat /etc/resolv
 resolvconf/  resolv.conf  
-
+`
